@@ -1,6 +1,7 @@
 Welcome to the dissonance wiki!
 
-**Dissonance Design Documentation**
+# **Dissonance Design Documentation**
+------------------------------------------------------------------------
 
 [MVP Features List](https://github.com/IrieY56/dissonance/wiki/MVP-Features-List)
 
