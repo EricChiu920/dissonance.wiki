@@ -8,9 +8,9 @@
 | password_digest | string    | null: false |   |   |
 | session_token   | string    | null: false |   |   |
 | timestamps      |           |             |   |   |
-- has_many `owned_servers` (Joins Table)
-  - has_many `created_servers` through `servers`
-- belongs_to `joined_servers`
+- has_many `created_servers`
+- has_many `invited_servers` (Join Table)
+   - has_many `joined_servers` through `invited_servers`
 - has_many `messages`
 ***
 - index on `username, unique: true`
@@ -21,14 +21,13 @@
 | Column Name | Data Type | Details     |   |   |
 |-------------|-----------|-------------|---|---|
 | name        | string    | null: false |   |   |
-| user_id     | integer   | null: false |   |   |
-| owner_id    | integer   |             |   |   |
+| owner_id    | integer   | null: false |   |   |
 | timestamps  |           |             |   |   |
 - owner_id `belongs_to owner` (User Model)
-- user_id `belongs_to invited_users` (Joins Table)
-  - has_many `Users through invited_users`
+- has_many `invited_users` (Join Table)
+  - has_many `users through invited_users`
 ***
-- index on `user_id`
+- index on `owner_id`
 
 ## `User_Servers`
 | Column Name | Data Type | Details     |   |   |
