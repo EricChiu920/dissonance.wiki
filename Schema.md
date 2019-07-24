@@ -8,8 +8,9 @@
 | password_digest | string    | null: false |   |   |
 | session_token   | string    | null: false |   |   |
 | timestamps      |           |             |   |   |
-- has_many `servers` (Joins Table)
+- has_many `owned_servers` (Joins Table)
   - has_many `created_servers` through `servers`
+- belongs_to `joined_servers`
 - has_many `messages`
 ***
 - index on `username, unique: true`
@@ -21,8 +22,9 @@
 |-------------|-----------|-------------|---|---|
 | name        | string    | null: false |   |   |
 | user_id     | integer   | null: false |   |   |
+| owner_id    | integer   |             |   |   |
 | timestamps  |           |             |   |   |
-- user_id `belongs_to owner`
+- owner_id `belongs_to owner` (User Model)
 - user_id `belongs_to invited_users` (Joins Table)
   - has_many `Users through invited_users`
 ***
