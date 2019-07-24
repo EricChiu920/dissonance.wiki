@@ -8,7 +8,7 @@
 | password_digest | string    | null: false |   |   |
 | session_token   | string    | null: false |   |   |
 | timestamps      |           |             |   |   |
-- has_many `servers`
+- has_many `servers` (Joins Table)
   - has_many `created_servers` through `servers`
 - has_many `messages`
 ***
@@ -23,7 +23,7 @@
 | user_id     | integer   | null: false |   |   |
 | timestamps  |           |             |   |   |
 - user_id `belongs_to owner`
-- user_id `belongs_to invited_users`
+- user_id `belongs_to invited_users` (Joins Table)
   - has_many `Users through invited_users`
 ***
 - index on `user_id`
