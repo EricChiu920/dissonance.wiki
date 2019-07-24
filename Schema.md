@@ -1,4 +1,6 @@
 Database Schema  
+
+
 | Column name     | Data type | Details     |   |   |
 |-----------------|-----------|-------------|---|---|
 | username        | string    | null: false |   |   |
