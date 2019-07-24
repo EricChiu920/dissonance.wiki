@@ -16,6 +16,7 @@
 |-------------|-----------|-------------|---|---|
 | name        | string    | null: false |   |   |
 | user_id     | integer   | null: false |   |   |
+| timestamps  |           |             |   |   |
 - user_id belongs_to owner
 - user_id belongs_to invited_users
   - has_many Users through invited_users
@@ -25,6 +26,7 @@
 |-------------|-----------|-------------|---|---|
 | server_id   | integer   | null: false |   |   |
 | user_id     | integer   | null: false |   |   |
+| timestamps  |           |             |   |   |
 - server_id belongs_to server
 - user_id belongs_to user
 
@@ -33,6 +35,7 @@
 |-------------|-----------|-------------|---|---|
 | name        | string    | null: false |   |   |
 | server_id   | integer   | null: false |   |   |
+| timestamps  |           |             |   |   |
 - server_id belongs_to server
 - has_many messages
 
@@ -42,5 +45,6 @@
 | body        | string    | null: false |   |   |
 | author_id   | integer   | null: false |   |   |
 | channel_id  | integer   | null: false |   |   |
+| timestamps  |           |             |   |   |
 - author_id belongs_to User
 - channel_id belongs_to Channel
