@@ -7,9 +7,40 @@
 | password_digest | string    | null: false |   |   |
 | session_token   | string    | null: false |   |   |
 | timestamps      |           |             |   |   |
+- has_many servers
+ - has_many created_servers through servers
+- has_many messages
 
 ## `Servers`  
 | Column Name | Data Type | Details     |   |   |
 |-------------|-----------|-------------|---|---|
 | name        | string    | null: false |   |   |
 | user_id     | integer   | null: false |   |   |
+- user_id belongs_to owner
+- user_id belongs_to invited_users
+ - has_many Users through invited_users
+
+## `User_Servers`
+| Column Name | Data Type | Details     |   |   |
+|-------------|-----------|-------------|---|---|
+| server_id   | integer   | null: false |   |   |
+| user_id     | integer   | null: false |   |   |
+- server_id belongs_to server
+- user_id belongs_to user
+
+## `Channels`  
+| Column Name | Data Type | Details     |   |   |
+|-------------|-----------|-------------|---|---|
+| name        | string    | null: false |   |   |
+| server_id   | integer   | null: false |   |   |
+- server_id belongs_to server
+- has_many messages
+
+## `Messages`
+| Column Name | Data Type | Details     |   |   |
+|-------------|-----------|-------------|---|---|
+| body        | string    | null: false |   |   |
+| author_id   | integer   | null: false |   |   |
+| channel_id  | integer   | null: false |   |   |
+- author_id belongs_to User
+- channel_id belongs_to Channel
