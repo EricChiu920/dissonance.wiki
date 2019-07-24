@@ -8,14 +8,9 @@
   - Add details to README
 
 3. Auth Pattern
-  - validations
-  - after initialization
-  - find by credentials
-  - is_password?
-  - password=
-  - reset session token
-  - generate session token
-  - ensure session token
+  - Users can Register, Sign In, Sign Out
+  - There is a demo user for testing
+  - Only logged in users can create servers
 
 4. Servers
    - Allow users to create servers
