@@ -8,7 +8,7 @@
 | session_token   | string    | null: false |   |   |
 | timestamps      |           |             |   |   |
 - has_many servers
- - has_many created_servers through servers
+  - has_many created_servers through servers
 - has_many messages
 
 ## `Servers`  
@@ -18,7 +18,7 @@
 | user_id     | integer   | null: false |   |   |
 - user_id belongs_to owner
 - user_id belongs_to invited_users
- - has_many Users through invited_users
+  - has_many Users through invited_users
 
 ## `User_Servers`
 | Column Name | Data Type | Details     |   |   |
