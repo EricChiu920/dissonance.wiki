@@ -25,6 +25,8 @@
 7. **Direct Messaging via private servers**
    - Users can DM other users.
 
+***
+
 ### Bonus
 8. **Search Messages**
    - Users can search messages in a server by body, or author
