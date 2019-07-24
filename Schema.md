@@ -8,8 +8,8 @@
 | password_digest | string    | null: false |   |   |
 | session_token   | string    | null: false |   |   |
 | timestamps      |           |             |   |   |
-- has_many `created_servers`
-- has_many `invited_servers` (Join Table)
+- `has_many created_servers`
+- `has_many `invited_servers` (Join Table)
    - has_many `joined_servers` through `invited_servers`
 - has_many `messages`
 ***
@@ -25,7 +25,7 @@
 | timestamps  |           |             |   |   |
 - owner_id `belongs_to owner` (User Model)
 - has_many `invited_users` (Join Table)
-  - has_many `users through invited_users`
+  - has_many `users` through `invited_users`
 ***
 - index on `owner_id`
 
@@ -48,7 +48,7 @@
 | server_id   | integer   | null: false |   |   |
 | timestamps  |           |             |   |   |
 - server_id `belongs_to server`
-- has_many `messages`
+- `has_many messages`
 ***
 - index on `server_id`
 
