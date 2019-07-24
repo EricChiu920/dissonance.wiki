@@ -9,7 +9,7 @@
 | session_token   | string    | null: false |   |   |
 | timestamps      |           |             |   |   |
 - `has_many created_servers`
-- `has_many `invited_servers` (Join Table)
+- `has_many invited_servers` (Join Table)
    - has_many `joined_servers` through `invited_servers`
 - has_many `messages`
 ***
