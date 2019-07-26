@@ -21,14 +21,14 @@ The following routes, defined in App, will render components after Sidebar
   - ServerDetail
 - /servers/new
   - ServerForm
-- /servers/edit
+- /servers/:serverId/edit
   - ServerForm
 ***
 - /channels/:channelId
   - ChannelDetail
 - /channels/new
   - ChannelForm
-- /channels/edit
+- /channels/:channelId/edit
   - ChannelForm
 ***
 - /messages
