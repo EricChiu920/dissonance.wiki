@@ -9,6 +9,7 @@
 
 ### `users`
  - `GET '/api/users/:id'` `Api::UsersController#Show`
+   - (Get servers and their channels along with user info)
  - `POST '/api/users'` `Api::UsersController#Create`
 
 ### `session`
@@ -17,10 +18,7 @@
 
 ### `servers`
  - `GET '/api/servers'` `Api::ServersController#Index`
- - `GET /api/users/:id/servers` `Api::ServersController#UserServers`
-    - (Gets all servers the user has joined)
  - `GET '/api/servers/:id'` `Api::ServersController#Show`  
-   - (Gets channels that the server has too)
  - `POST '/api/servers'` `Api::ServersController#Create`
  - `PATCH '/api/servers/:id` `Api::ServersController#Update`
  - `DELETE '/api/servers/:id'` `Api::ServersController#Destroy`
