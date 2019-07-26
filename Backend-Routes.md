@@ -20,8 +20,8 @@
  - `GET '/api/servers'` `Api::ServersController#Index`
  - `GET '/api/servers/:id'` `Api::ServersController#Show`  
  - `POST '/api/servers'` `Api::ServersController#Create`
- - `PATCH '/api/servers/:id` `Api::ServersController#Update`
- - `DELETE '/api/servers/:id'` `Api::ServersController#Destroy`
+ - `PATCH '/api/servers/:id` `Api::ServersController#Update` (Owner only)
+ - `DELETE '/api/servers/:id'` `Api::ServersController#Destroy` (Owner only)
 
 ### `channels`
  - `GET '/api/channels/:id'` `Api::ChannelsController#Show`  
