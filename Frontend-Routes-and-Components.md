@@ -13,7 +13,7 @@ The following routes, defined in App, will render components after Sidebar
   - LoginForm
 - /register
   - LoginForm
-
+***
 - /servers
   - ServersIndex
 - /servers/:serverId
@@ -23,14 +23,14 @@ The following routes, defined in App, will render components after Sidebar
   - ServerForm
 - /servers/edit
   - ServerForm
-
+***
 - /channels/:channelId
   - ChannelDetail
 - /channels/new
   - ChannelForm
 - /channels/edit
   - ChannelForm
-
+***
 - /messages
   - MessagesIndex
 - /messages/new
