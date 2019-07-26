@@ -16,7 +16,8 @@
  - `DELETE '/api/session'` `Api:SessionsController#Destroy`
 
 ### `servers`
- - `GET '/api/servers'` `Api::ServersController#Index`  
+ - `GET '/api/servers'` `Api::ServersController#Index`
+ - `GET /api/users/:id/servers` `Api::ServersController#UserServers`
     - (Gets all servers the user has joined)
  - `GET '/api/servers/:id'` `Api::ServersController#Show`  
    - (Gets channels that the server has too)
