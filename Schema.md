@@ -53,12 +53,13 @@
 - index on `server_id`
 
 ## `Messages`
-| Column Name | Data Type | Details     |
-|-------------|-----------|-------------|
-| body        | string    | null: false |
-| author_id   | integer   | null: false |
-| channel_id  | integer   | null: false |
-| timestamps  |           |             |
+| Column Name | Data Type | Details                       |
+|-------------|-----------|-------------------------------|
+| body        | string    | null: false                   |
+| edited      | boolean   | null: false, default: false | |
+| author_id   | integer   | null: false                   |
+| channel_id  | integer   | null: false                   |
+| timestamps  |           |                               |
 - author_id belongs_to `User`
 - channel_id belongs_to `Channel`
 ***
