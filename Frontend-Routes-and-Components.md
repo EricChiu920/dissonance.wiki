@@ -16,6 +16,9 @@ The following routes, defined in App, will render components after Sidebar
 ***
 - /servers
   - ServersIndex
+    - ServerContainer
+      - ServerIcon
+      - ServerDetails
 - /servers/:serverId
   - ChannelsIndex
   - ServerDetail
