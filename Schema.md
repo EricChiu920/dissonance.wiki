@@ -4,7 +4,6 @@
 | Column Name     | Data Type | Details     |
 |-----------------|-----------|-------------|
 | username        | string    | null: false |
-| email           | string    | null: false |
 | password_digest | string    | null: false |
 | session_token   | string    | null: false |
 | timestamps      |           |             |
@@ -18,11 +17,12 @@
 - index on `session_token, unique: true`
 
 ## `Servers`  
-| Column Name | Data Type | Details     |
-|-------------|-----------|-------------|
-| name        | string    | null: false |
-| owner_id    | integer   | null: false |
-| timestamps  |           |             |
+| Column Name | Data Type | Details        |
+|-------------|-----------|-------------   |
+| name        | string    | null: false    |
+| owner_id    | integer   | null: false    |
+| private     | boolean   |                |
+| timestamps  |           |                |
 - owner_id belongs_to `owner` (User Model)
 - has_many `invited_users` (Join Table)
   - has_many `users` through `invited_users`
