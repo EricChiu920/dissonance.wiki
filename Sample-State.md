@@ -6,7 +6,6 @@
         id: 1,
         username: Mark53,
         email: mark53@gmail.com,
-        messages: [1, 4, 8],
         createdServers: [1, 2, 8],
         joinedServers: [1, 2, 3, 8],
       },
@@ -14,7 +13,6 @@
         id: 5,
         username: guest,
         email: guest@example.com,
-        messages: [20, 21, 22, 23, 55, 57, 61],
         createdServers: [18],
         joinedServers: [1, 2, 5, 10],
       }
