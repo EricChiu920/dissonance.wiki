@@ -4,6 +4,7 @@
 | Column Name     | Data Type | Details     |
 |-----------------|-----------|-------------|
 | username        | string    | null: false |
+| email           | string    | null: false |
 | password_digest | string    | null: false |
 | session_token   | string    | null: false |
 | timestamps      |           |             |
@@ -13,6 +14,7 @@
 - has_many `messages`
 ***
 - index on `username, unique: true`
+- index on `email, unique: true`
 - index on `session_token, unique: true`
 
 ## `Servers`  
